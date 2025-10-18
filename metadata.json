@@ -1,0 +1,5 @@
+{
+  "name": "Paper to Podcast AI",
+  "description": "Upload a research paper (as a .pdf file) and this application will generate an easy-to-understand podcast script and audio file using AI.",
+  "requestFramePermissions": []
+}
